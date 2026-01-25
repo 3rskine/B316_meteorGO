@@ -1,9 +1,3 @@
-這是一份專業的 `README.md` 草稿，針對你發布 EXE 的需求量身打造。包含了 **英文版** 與 **繁體中文版**，並強調了「免安裝」與「操作流程」。
-
-你可以直接將以下內容複製到你 GitHub Repo 的 `README.md` 文件中。
-
----
-
 # ☄️ Meteor Studio Lite
 
 **Meteor Studio Lite** is a lightweight, AI-assisted annotation tool designed specifically for astronomical meteor detection. Built with **PySide6** and **YOLOv11**, it streamlines the process of labeling, filtering, and refining meteor datasets using an Active Learning workflow.
