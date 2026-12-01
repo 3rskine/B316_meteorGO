@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ufocapture_record version="215" y="2022" mo="10" d="22" h="23" m="05" s="58.64" trig="1" frames="120" lng="120.8736" lat="23.4686" alt="2862.0" tz="28800" u2="224" cx="640" cy="480" fps="29.970" head="30" tail="30" diff="1" sipos="1" sisize="15" dlev="25" dsize="5" lid="Lulin" observer="___" sid="NB" cam="Watec902H2U" lens="" cap="" comment="" interlace="1" bbf="0" dropframe="5">
+    <ufocapture_paths hit="41">
+     <uc_path fno="30" ono="1" pixel="16" bmax="109" x="547.9" y="299.3"></uc_path>
+     <uc_path fno="30" ono="3" pixel="30" bmax="109" x="589.2" y="288.5"></uc_path>
+     <uc_path fno="30" ono="4" pixel="36" bmax="109" x="567.6" y="291.0"></uc_path>
+     <uc_path fno="30" ono="5" pixel="70" bmax="109" x="629.2" y="286.3"></uc_path>
+     <uc_path fno="30" ono="6" pixel="9" bmax="109" x="549.0" y="280.7"></uc_path>
+     <uc_path fno="30" ono="7" pixel="54" bmax="109" x="616.5" y="282.4"></uc_path>
+     <uc_path fno="30" ono="8" pixel="31" bmax="109" x="595.1" y="275.0"></uc_path>
+     <uc_path fno="30" ono="9" pixel="93" bmax="109" x="606.3" y="296.9"></uc_path>
+     <uc_path fno="30" ono="11" pixel="42" bmax="109" x="631.3" y="269.8"></uc_path>
+     <uc_path fno="30" ono="12" pixel="12" bmax="109" x="576.2" y="268.8"></uc_path>
+     <uc_path fno="30" ono="13" pixel="35" bmax="109" x="618.5" y="266.5"></uc_path>
+     <uc_path fno="30" ono="14" pixel="21" bmax="109" x="631.2" y="253.0"></uc_path>
+     <uc_path fno="30" ono="15" pixel="5" bmax="109" x="588.8" y="254.8"></uc_path>
+     <uc_path fno="30" ono="16" pixel="10" bmax="109" x="517.5" y="296.4"></uc_path>
+     <uc_path fno="30" ono="17" pixel="7" bmax="109" x="611.4" y="248.3"></uc_path>
+     <uc_path fno="31" ono="10" pixel="6" bmax="29" x="631.3" y="469.0"></uc_path>
+     <uc_path fno="33" ono="10" pixel="45" bmax="36" x="631.0" y="471.0"></uc_path>
+     <uc_path fno="36" ono="2" pixel="8" bmax="31" x="618.0" y="450.0"></uc_path>
+     <uc_path fno="36" ono="10" pixel="50" bmax="31" x="629.9" y="468.8"></uc_path>
+     <uc_path fno="36" ono="18" pixel="17" bmax="31" x="631.6" y="447.6"></uc_path>
+     <uc_path fno="36" ono="19" pixel="6" bmax="31" x="629.7" y="431.3"></uc_path>
+     <uc_path fno="48" ono="2" pixel="496" bmax="238" x="618.0" y="450.0"></uc_path>
+     <uc_path fno="48" ono="10" pixel="118" bmax="238" x="629.1" y="470.9"></uc_path>
+     <uc_path fno="48" ono="18" pixel="70" bmax="238" x="632.7" y="441.9"></uc_path>
+     <uc_path fno="48" ono="19" pixel="194" bmax="238" x="625.4" y="424.1"></uc_path>
+     <uc_path fno="49" ono="1" pixel="25" bmax="250" x="533.6" y="289.1"></uc_path>
+     <uc_path fno="49" ono="3" pixel="230" bmax="250" x="588.0" y="282.9"></uc_path>
+     <uc_path fno="49" ono="4" pixel="30" bmax="250" x="571.5" y="283.3"></uc_path>
+     <uc_path fno="49" ono="5" pixel="353" bmax="250" x="625.5" y="285.8"></uc_path>
+     <uc_path fno="49" ono="6" pixel="4" bmax="250" x="534.5" y="281.0"></uc_path>
+     <uc_path fno="49" ono="7" pixel="168" bmax="250" x="611.7" y="277.5"></uc_path>
+     <uc_path fno="49" ono="8" pixel="184" bmax="250" x="593.5" y="265.4"></uc_path>
+     <uc_path fno="49" ono="9" pixel="42" bmax="250" x="615.2" y="303.7"></uc_path>
+     <uc_path fno="49" ono="11" pixel="166" bmax="250" x="627.1" y="260.7"></uc_path>
+     <uc_path fno="49" ono="12" pixel="78" bmax="250" x="577.1" y="266.0"></uc_path>
+     <uc_path fno="49" ono="13" pixel="90" bmax="250" x="613.0" y="256.2"></uc_path>
+     <uc_path fno="49" ono="14" pixel="137" bmax="250" x="625.6" y="244.8"></uc_path>
+     <uc_path fno="49" ono="15" pixel="181" bmax="250" x="593.1" y="247.3"></uc_path>
+     <uc_path fno="49" ono="16" pixel="15" bmax="250" x="530.2" y="285.2"></uc_path>
+     <uc_path fno="49" ono="17" pixel="135" bmax="250" x="608.8" y="240.8"></uc_path>
+     <uc_path fno="89" ono="10" pixel="11" bmax="33" x="634.2" y="476.5"></uc_path>
+    </ufocapture_paths>
+</ufocapture_record>

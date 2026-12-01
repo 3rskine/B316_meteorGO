@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+user_settings.json
+system_logs/
+範例資料/AVI/
+範例資料/輸出/*
+!範例資料/輸出/說明.txt
+*.zip
