@@ -78,8 +78,8 @@ flowchart LR
 **需求**：Windows、Python 3.10 以上（安裝時勾選 *Add Python to PATH*）
 
 ```powershell
-git clone https://github.com/3rskine/MeteorStudio_Lite.git
-cd MeteorStudio_Lite
+git clone https://github.com/3rskine/B316_meteorGO.git
+cd B316_meteorGO
 ```
 
 然後雙擊 **`一鍵啟動.bat`**。第一次會自動建立虛擬環境並安裝套件（PySide6、OpenCV、Ultralytics），之後直接開啟。
