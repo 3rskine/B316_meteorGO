@@ -55,6 +55,9 @@
 
 ## 🔄 流程
 
+![B316 Meteor GO 系統架構，包含觀測資料、預框選、人工審查與資料集輸出](docs/images/system-architecture.png)
+
+
 ```mermaid
 flowchart LR
     A["📂 原始資料<br/>XML · BMP · AVI"] --> B["🟨 XML 框<br/>軌跡 → 框"]
