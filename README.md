@@ -55,24 +55,55 @@
 
 ## 🔄 流程
 
-![B316 Meteor GO 系統架構，包含觀測資料、預框選、人工審查與資料集輸出](docs/images/system-architecture.png)
-
-
 ```mermaid
-flowchart LR
-    A["📂 原始資料<br/>XML · BMP · AVI"] --> B["🟨 XML 框<br/>軌跡 → 框"]
-    A --> C["🟦 YOLO 預框選"]
-    B --> D{"開關<br/>XML ⇄ YOLO"}
-    C --> D
-    B & C --> E["IoU 比對<br/>爭議優先"]
-    D --> F["👀 人工審查<br/>圖片 + 影片並排"]
-    E --> F
-    F -->|W/E/S/Q| G["分流 + 紀錄"]
-    G --> H["📦 YOLO 資料集"]
-    H --> I["訓練新模型"]
-    I -.更準的預框.-> C
-    G -.校準邊距.-> B
+---
+config:
+  theme: neutral
+  flowchart:
+    curve: linear
+    htmlLabels: false
+    nodeSpacing: 24
+    rankSpacing: 40
+---
+flowchart TB
+  subgraph INPUT["觀測資料"]
+    direction LR
+    XML@{ img: "https://cdn-icons-png.flaticon.com/128/8613/8613672.png", label: "UFOCapture XML", pos: "b", h: 32, w: 32, constraint: "on" }
+    BMP@{ img: "https://cdn-icons-png.flaticon.com/128/12270/12270986.png", label: "BMP 影像", pos: "b", h: 32, w: 32, constraint: "on" }
+    AVI@{ img: "https://cdn-icons-png.flaticon.com/128/309/309531.png", label: "AVI 影片（選用）", pos: "b", h: 32, w: 32, constraint: "on" }
+    XML ~~~ BMP ~~~ AVI
+  end
+  subgraph PRE["雙路預框"]
+    direction LR
+    BOX("XML 軌跡＋邊距")
+    YOLO@{ img: "https://cdn-icons-png.flaticon.com/128/16706/16706306.png", label: "YOLO 從 BMP 預測", pos: "b", h: 32, w: 32, constraint: "on" }
+    IOU@{ img: "https://cdn-icons-png.flaticon.com/128/668/668946.png", label: "IoU 分歧排序", pos: "b", h: 32, w: 32, constraint: "on" }
+    BOX & YOLO --> IOU
+  end
+  subgraph REVIEW["人工審查與輸出"]
+    direction LR
+    UI@{ img: "https://cdn-icons-png.flaticon.com/128/5527/5527591.png", label: "PySide6 · 對照與修框", pos: "b", h: 32, w: 32, constraint: "on" }
+    DEC("W／E／S／Q 分流")
+    CSV@{ img: "https://cdn-icons-png.flaticon.com/128/15267/15267097.png", label: "決策紀錄 CSV", pos: "b", h: 32, w: 32, constraint: "on" }
+    SET@{ img: "https://cdn-icons-png.flaticon.com/128/12270/12270986.png", label: "YOLO 資料集", pos: "b", h: 32, w: 32, constraint: "on" }
+    UI --> DEC --> CSV & SET
+  end
+  subgraph ITERATE["下一輪標註"]
+    direction LR
+    TUNE("用重畫結果校準 XML 邊距")
+    TRAIN("由匯出資料訓練新 YOLO 權重")
+    TUNE ~~~ TRAIN
+  end
+  INPUT --> PRE
+  PRE -->|分歧樣本優先；可對照 AVI| REVIEW
+  REVIEW -.-> ITERATE
+  style INPUT fill:#eef5ff,stroke:#a7bfe4,color:#243b57
+  style PRE fill:#ecf6ef,stroke:#9bbba8,color:#243b57
+  style REVIEW fill:#fff4e8,stroke:#d8bda0,color:#243b57
+  style ITERATE fill:#f3f6fa,stroke:#abbcd0,color:#243b57
 ```
+
+Flaticon 圖示作者 · [rizal2109](https://www.flaticon.com/free-icon/xml-file_8613672) · [pictranoosa](https://www.flaticon.com/free-icon/file-and-folder_12270986) · [Freepik](https://www.flaticon.com/free-icon/video-camera_309531) · [Sympnoiaicon](https://www.flaticon.com/free-icon/artificial-intelligence-chip_16706306) · [Smashicons](https://www.flaticon.com/free-icon/analytics_668946) · [verry purnomo](https://www.flaticon.com/free-icon/checklist_5527591) · [Steven Edward Simanjuntak](https://www.flaticon.com/free-icon/csv-file-format_15267097)
 
 更完整的架構與資料夾說明：[docs/標註管線架構.md](docs/標註管線架構.md)
 
